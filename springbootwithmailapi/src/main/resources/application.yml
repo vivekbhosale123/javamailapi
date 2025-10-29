@@ -1,0 +1,16 @@
+spring:
+  mail:
+    host: smtp.gmail.com
+    port: 587
+    username: vivekbhosale146@gmail.com
+    password: wjit tsab omzl eldt
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+
+spring.application.name: springbootwithmailapi
+server:
+  port: 2025
